@@ -1,5 +1,7 @@
 ﻿# Talent Market Scout Agent
 
+**Live Demo:** [Launch Talent Market Scout](https://talent-market-scout-ashok.streamlit.app)
+
 A human-in-the-loop AI agent, built with **LangGraph** and **LangChain**, that turns a hiring request
 such as *"Data Analyst, Bangalore"* into an **evidence-backed talent market brief**. The brief covers
 how many jobs are open, what they pay, which skills employers want, and how hard the role will be to
