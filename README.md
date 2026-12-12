@@ -1,4 +1,4 @@
-# Talent Market Scout Agent
+﻿# Talent Market Scout Agent
 
 A human-in-the-loop AI agent, built with **LangGraph** and **LangChain**, that turns a hiring request
 such as *"Data Analyst, Bangalore"* into an **evidence-backed talent market brief**. The brief covers
@@ -24,7 +24,7 @@ for the one-page write-up.
 Requires Python 3.11+.
 
 ```powershell
-git clone <this-repo-url>
+git clone https://github.com/Ashokyadav88/talent-market-scout.git
 cd talent-market-scout
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
@@ -35,7 +35,7 @@ python scripts/check_env.py   # verifies libraries and that keys are set (never 
 
 On macOS or Linux, use `source .venv/bin/activate` and `cp .env.example .env`.
 
-### API keys (both free)
+### API keys (free-tier available)
 
 | Key | Where to get it |
 |---|---|
@@ -69,7 +69,7 @@ python -m talent_scout "Data Analyst, Bangalore" --review-plan --save out/da_blr
 python -m pytest -q
 ```
 
-The 40 tests use a scripted fake LLM and a mock Adzuna server. They cover the graph routing, both pauses,
+The 44 tests use a scripted fake LLM and a mock Adzuna server. They cover the graph routing, both pauses,
 the 2-retry broadening limit, more than 200 postings batched in parallel, API errors, timeouts and rate
 limits, LLM failures, salary normalisation, skill merging, the number-traceability guard, long-term
 memory, the quota budget, and a headless test of the Streamlit UI.
@@ -96,7 +96,7 @@ Each run produces a `MarketBrief` ([talent_scout/models.py](talent_scout/models.
 - **Summary:** 2-3 sentences.
 - **Insights:** each has a confidence tag (High, Medium or Low), the number of postings behind it, and
   the IDs of the facts it cites.
-- **Recommendations:** job title, salary band (P25-P75 of disclosed annualised pay), top skills for the
+- **Recommendations:** job title, salary band (P25-P75 of disclosed annualised pay, when at least 3 salaries are disclosed), top skills for the
   job description, and tips.
 - **Hiring outlook:** Favourable, Competitive or Hard to fill, with a one-line reason.
 - **Run notes:** questions and answers, plan review, every search attempt with its tool calls, retries
@@ -164,3 +164,4 @@ docs/                      architecture, write-up, demo script, interview guide
 The app runs on Streamlit Community Cloud. Push the repo to GitHub, create an app pointing at `app.py`,
 and add `GOOGLE_API_KEY`, `ADZUNA_APP_ID` and `ADZUNA_APP_KEY` under *Secrets*. Never commit
 `.streamlit/secrets.toml`.
+
