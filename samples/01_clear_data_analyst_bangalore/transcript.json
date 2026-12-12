@@ -1,0 +1,15 @@
+{
+  "request": "Data Analyst, Bangalore",
+  "pauses": [],
+  "graph_steps": [
+    "Understanding the request",
+    "Planning the search",
+    "Fetching postings from Adzuna (tool calls)",
+    "Too few postings - broadening the search",
+    "Fetching postings from Adzuna (tool calls)",
+    "Preparing batches",
+    "Analysing a batch of postings",
+    "Writing the market brief"
+  ],
+  "clarifying_questions_asked": 0
+}

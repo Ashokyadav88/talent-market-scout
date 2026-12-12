@@ -1,0 +1,22 @@
+# Secrets - never commit
+.env
+.streamlit/secrets.toml
+
+# Confidential assessment document - never commit
+*.pdf
+
+# Local runtime data
+.cache/
+.data/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Editor / OS / tooling
+.vscode/
+.idea/
+.claude/
+Thumbs.db
+.DS_Store

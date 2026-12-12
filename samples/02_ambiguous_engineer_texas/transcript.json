@@ -1,0 +1,29 @@
+{
+  "request": "Engineer, Texas",
+  "pauses": [
+    {
+      "type": "clarify",
+      "questions": [
+        "Which type of engineer are you looking for (e.g., software, civil, mechanical, or electrical)?",
+        "Are you looking to hire across the entire state of Texas, or within a specific city like Austin, Houston, or Dallas?"
+      ],
+      "answers": [
+        "Software engineer",
+        "Austin"
+      ]
+    }
+  ],
+  "graph_steps": [
+    "Understanding the request",
+    "Applying your answers",
+    "Understanding the request",
+    "Planning the search",
+    "Fetching postings from Adzuna (tool calls)",
+    "Too few postings - broadening the search",
+    "Fetching postings from Adzuna (tool calls)",
+    "Preparing batches",
+    "Analysing a batch of postings",
+    "Writing the market brief"
+  ],
+  "clarifying_questions_asked": 2
+}

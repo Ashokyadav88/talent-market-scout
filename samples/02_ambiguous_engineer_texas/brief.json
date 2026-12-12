@@ -1,0 +1,716 @@
+{
+  "role": "Software Engineer",
+  "location": "Austin, Texas",
+  "country_code": "us",
+  "currency": "USD",
+  "generated_at": "2026-12-12T08:07:26.343099Z",
+  "summary": "The software engineering market in Texas demonstrates active hiring, with 4,137 total ads reported and 34 relevant postings analysed, all 34 of which were posted in the last 7 days. Demand is weighted towards senior talent (13 of 24 listings with stated levels) and major tech employers such as Oracle. Pay transparency remains low, with only 9 of 34 postings disclosing salary information.",
+  "insights": [
+    {
+      "dimension": "demand",
+      "text": "Hiring demand is extremely active and recent, with 34 of 34 postings (100%) published within the last 7 days out of 4,137 total ads reported.",
+      "confidence": "High",
+      "n_postings": 34,
+      "fact_ids": [
+        "F-demand-volume",
+        "F-demand-recency"
+      ]
+    },
+    {
+      "dimension": "demand",
+      "text": "Seniority demand leans heavily toward experienced engineers, with senior roles taking 13 of the 24 postings that state a level, followed by lead (4) and junior (4) positions.",
+      "confidence": "Medium",
+      "n_postings": 24,
+      "fact_ids": [
+        "F-demand-seniority"
+      ]
+    },
+    {
+      "dimension": "demand",
+      "text": "Hiring is spread across 24 distinct employers, with the top 5—Oracle (6), DataAnnotation (4), Oracle Corporation (3), Dell Technologies (1), and Apple (1)—representing 44% of analysed listings.",
+      "confidence": "High",
+      "n_postings": 34,
+      "fact_ids": [
+        "F-demand-employers"
+      ]
+    },
+    {
+      "dimension": "compensation",
+      "text": "Salary disclosure is limited, with 9 of 34 postings (26%) revealing pay details. Directional only due to low sample size, the annualised median salary is USD 115,000, with the middle 50% spanning USD 112,320 to USD 174,800.",
+      "confidence": "Low",
+      "n_postings": 9,
+      "fact_ids": [
+        "F-comp-disclosure",
+        "F-comp-range"
+      ]
+    },
+    {
+      "dimension": "skills",
+      "text": "AI is the most frequently requested skill, present in 7 of 34 postings (21%), while Full-stack, Machine Learning, and Software Testing are each requested in 4 of 34 postings (12%).",
+      "confidence": "Medium",
+      "n_postings": 4,
+      "fact_ids": [
+        "F-skill-1",
+        "F-skill-2",
+        "F-skill-3",
+        "F-skill-4"
+      ]
+    },
+    {
+      "dimension": "skills",
+      "text": "Core cloud and backend skills remain key requirements, with AWS, Restful Api, Microservices, and Java each appearing in 3 of 34 postings (9%).",
+      "confidence": "Medium",
+      "n_postings": 3,
+      "fact_ids": [
+        "F-skill-5",
+        "F-skill-6",
+        "F-skill-7",
+        "F-skill-8"
+      ]
+    }
+  ],
+  "recommendations": {
+    "job_title": "Software Engineer",
+    "salary_band": {
+      "currency": "USD",
+      "period": "year",
+      "low": 112320.0,
+      "high": 174800.0,
+      "basis": "Middle 50% (P25-P75) of 9 employer-disclosed, annualised salaries"
+    },
+    "top_skills": [
+      "AI",
+      "Full-stack",
+      "Machine Learning",
+      "Software Testing",
+      "AWS",
+      "Restful Api"
+    ],
+    "jd_tips": [
+      "Highlight AI and Machine Learning requirements to attract top tech talent.",
+      "Promote flexible work options, as 7 of 12 postings stating work arrangements offer remote options.",
+      "Disclose clear salary ranges to stand out, given only 26% of postings currently publish pay details."
+    ]
+  },
+  "hiring_outlook": {
+    "rating": "Competitive",
+    "reason": "High recent posting volume and active hiring by major enterprise tech firms create competition for senior software engineering talent."
+  },
+  "run_notes": {
+    "questions_and_answers": [
+      {
+        "question": "Which type of engineer are you looking for (e.g., software, civil, mechanical, or electrical)?",
+        "answer": "Software engineer"
+      },
+      {
+        "question": "Are you looking to hire across the entire state of Texas, or within a specific city like Austin, Houston, or Dallas?",
+        "answer": "Austin"
+      }
+    ],
+    "plan_review": "not requested",
+    "search_attempts": [
+      {
+        "attempt": 1,
+        "plan_summary": "titles ['Software Engineer', 'Software Developer'] in 'Austin' (us), last 30 days",
+        "tool_calls": [
+          {
+            "what": "Software Engineer",
+            "where": "Austin",
+            "country": "us",
+            "max_days_old": 30,
+            "page": 1,
+            "returned": 50,
+            "total_available": 1052,
+            "from_cache": false,
+            "error": null
+          },
+          {
+            "what": "Software Developer",
+            "where": "Austin",
+            "country": "us",
+            "max_days_old": 30,
+            "page": 1,
+            "returned": 50,
+            "total_available": 961,
+            "from_cache": false,
+            "error": null
+          }
+        ],
+        "new_unique_postings": 68,
+        "relevant_total": 18,
+        "note": ""
+      },
+      {
+        "attempt": 2,
+        "plan_summary": "titles ['Software Engineer', 'Software Developer'] in 'Texas' (us), last 30 days",
+        "tool_calls": [
+          {
+            "what": "Software Engineer",
+            "where": "Texas",
+            "country": "us",
+            "max_days_old": 30,
+            "page": 1,
+            "returned": 50,
+            "total_available": 4047,
+            "from_cache": false,
+            "error": null
+          },
+          {
+            "what": "Software Developer",
+            "where": "Texas",
+            "country": "us",
+            "max_days_old": 30,
+            "page": 1,
+            "returned": 50,
+            "total_available": 4137,
+            "from_cache": false,
+            "error": null
+          }
+        ],
+        "new_unique_postings": 60,
+        "relevant_total": 34,
+        "note": ""
+      }
+    ],
+    "broadening_retries_used": 1,
+    "stopped_with_too_few_postings": false,
+    "postings_fetched_unique": 128,
+    "postings_relevant": 34,
+    "postings_analysed": 34,
+    "analysis_batches": 1,
+    "assumptions": [
+      "Assuming all seniority levels apply.",
+      "Assuming any work arrangement (onsite, hybrid, or remote).",
+      "Search broadened (retry 1): Broadened the location from Austin to Texas to increase the pool of relevant job postings."
+    ],
+    "data_limitations": [
+      "Adzuna returns a ~500-character description snippet, so skills mentioned only in the full ad text can be missed",
+      "Salaries marked by Adzuna as estimated are excluded; only employer-disclosed pay is used",
+      "Job-ad counts measure employer demand, not the size of the talent pool"
+    ],
+    "errors": [],
+    "llm_events": [
+      "analyse batch 1: 2 postings not returned by the LLM; keyword skill scan used for them"
+    ],
+    "confidence_rules": "High = backed by >= 30 postings (a sample where one odd ad cannot move the result much); Medium = 10-29 postings, or High evidence that is mixed (e.g. salary middle-50% spread wider than the median itself, pay disclosed by < 25% of postings, a skill seen in < 5 postings, or skills identifiable in < 50% of postings); Low = fewer than 10 postings, directional only. Skill shares are judged on the postings in which any skill could be identified. Any insight citing several facts takes the weakest confidence among them."
+  },
+  "facts": [
+    {
+      "id": "F-demand-volume",
+      "dimension": "demand",
+      "statement": "34 relevant unique postings were analysed; Adzuna reported 4,137 matching ads in total for the main search",
+      "n_postings": 34,
+      "confidence": "High",
+      "confidence_reason": "34 postings (>= 30) with consistent evidence",
+      "evidence_ids": [
+        "6000893378",
+        "6000790331",
+        "6000775212",
+        "6000759432",
+        "6000759286",
+        "6000755865",
+        "6000755058",
+        "6000695834",
+        "6000695368",
+        "6000692375"
+      ],
+      "data": {
+        "reported_total": 4137
+      }
+    },
+    {
+      "id": "F-demand-recency",
+      "dimension": "demand",
+      "statement": "34 of 34 dated postings (100%) were posted in the last 7 days; median posting age is 0 days",
+      "n_postings": 34,
+      "confidence": "High",
+      "confidence_reason": "34 postings (>= 30) with consistent evidence",
+      "evidence_ids": [
+        "6000893378",
+        "6000790331",
+        "6000775212",
+        "6000759432",
+        "6000759286",
+        "6000755865",
+        "6000755058",
+        "6000695834",
+        "6000695368",
+        "6000692375"
+      ],
+      "data": {}
+    },
+    {
+      "id": "F-demand-employers",
+      "dimension": "demand",
+      "statement": "Top hiring employers: Oracle (6), DataAnnotation (4), Oracle Corporation (3), Dell Technologies (1), Apple (1); the top 5 account for 44% of postings across 24 distinct employers",
+      "n_postings": 34,
+      "confidence": "High",
+      "confidence_reason": "34 postings (>= 30) with consistent evidence",
+      "evidence_ids": [
+        "6000893378",
+        "6000790331",
+        "6000759432",
+        "6000759286",
+        "6000755865",
+        "6000695368",
+        "6000692375",
+        "6000390924",
+        "6000390895",
+        "5999928911"
+      ],
+      "data": {
+        "distinct_employers": 24
+      }
+    },
+    {
+      "id": "F-demand-seniority",
+      "dimension": "demand",
+      "statement": "Seniority mix (where stated): senior 13, lead 4, junior 4, mid 2, intern 1 (24 of 34 postings state a level)",
+      "n_postings": 24,
+      "confidence": "Medium",
+      "confidence_reason": "24 postings (10-29)",
+      "evidence_ids": [
+        "6000893378",
+        "6000790331",
+        "6000775212",
+        "6000759432",
+        "6000759286",
+        "6000755865",
+        "6000755058",
+        "6000695834",
+        "6000695368",
+        "6000692375"
+      ],
+      "data": {
+        "counts": {
+          "lead": 4,
+          "senior": 13,
+          "mid": 2,
+          "junior": 4,
+          "intern": 1
+        }
+      }
+    },
+    {
+      "id": "F-demand-workmode",
+      "dimension": "demand",
+      "statement": "Work arrangement (where stated): remote 7, hybrid 4, onsite 1 (12 of 34 postings state it)",
+      "n_postings": 12,
+      "confidence": "Medium",
+      "confidence_reason": "12 postings (10-29)",
+      "evidence_ids": [
+        "6000893378",
+        "6000790331",
+        "6000775212",
+        "6000759432",
+        "6000759286",
+        "6000755865",
+        "6000755058",
+        "6000695834",
+        "6000695368",
+        "6000692375"
+      ],
+      "data": {
+        "counts": {
+          "hybrid": 4,
+          "remote": 7,
+          "onsite": 1
+        }
+      }
+    },
+    {
+      "id": "F-comp-disclosure",
+      "dimension": "compensation",
+      "statement": "9 of 34 postings (26%) disclose an employer-stated salary",
+      "n_postings": 34,
+      "confidence": "High",
+      "confidence_reason": "34 postings (>= 30) with consistent evidence",
+      "evidence_ids": [
+        "6000893378",
+        "6000755058",
+        "6000695834",
+        "6000673483",
+        "6000658792",
+        "6000584058",
+        "6000583425",
+        "6000583274",
+        "6000450672"
+      ],
+      "data": {}
+    },
+    {
+      "id": "F-comp-range",
+      "dimension": "compensation",
+      "statement": "Annualised median salary USD 115,000; middle 50% USD 112,320 - USD 174,800 (from 9 postings with disclosed pay)",
+      "n_postings": 9,
+      "confidence": "Low",
+      "confidence_reason": "only 9 postings (< 10)",
+      "evidence_ids": [
+        "6000893378",
+        "6000755058",
+        "6000695834",
+        "6000673483",
+        "6000658792",
+        "6000584058",
+        "6000583425",
+        "6000583274",
+        "6000450672"
+      ],
+      "data": {
+        "median": 115000.0,
+        "p25": 112320.0,
+        "p75": 174800.0
+      }
+    },
+    {
+      "id": "F-skill-1",
+      "dimension": "skills",
+      "statement": "AI is requested in 7 of 34 postings (21%)",
+      "n_postings": 7,
+      "confidence": "Medium",
+      "confidence_reason": "24 postings (10-29)",
+      "evidence_ids": [
+        "6000893378",
+        "6000759432",
+        "6000759286",
+        "6000695368",
+        "6000692375",
+        "5999928819",
+        "5999906419"
+      ],
+      "data": {
+        "skill": "AI",
+        "count": 7
+      }
+    },
+    {
+      "id": "F-skill-2",
+      "dimension": "skills",
+      "statement": "Full-stack is requested in 4 of 34 postings (12%)",
+      "n_postings": 4,
+      "confidence": "Medium",
+      "confidence_reason": "24 postings (10-29)",
+      "evidence_ids": [
+        "6000759432",
+        "6000692375",
+        "6000583274",
+        "5999928819"
+      ],
+      "data": {
+        "skill": "Full-stack",
+        "count": 4
+      }
+    },
+    {
+      "id": "F-skill-3",
+      "dimension": "skills",
+      "statement": "Machine Learning is requested in 4 of 34 postings (12%)",
+      "n_postings": 4,
+      "confidence": "Medium",
+      "confidence_reason": "24 postings (10-29)",
+      "evidence_ids": [
+        "6000759432",
+        "6000759286",
+        "6000695368",
+        "6000692375"
+      ],
+      "data": {
+        "skill": "Machine Learning",
+        "count": 4
+      }
+    },
+    {
+      "id": "F-skill-4",
+      "dimension": "skills",
+      "statement": "Software Testing is requested in 4 of 34 postings (12%)",
+      "n_postings": 4,
+      "confidence": "Medium",
+      "confidence_reason": "24 postings (10-29)",
+      "evidence_ids": [
+        "6000755865",
+        "6000390895",
+        "5999928911",
+        "5999925945"
+      ],
+      "data": {
+        "skill": "Software Testing",
+        "count": 4
+      }
+    },
+    {
+      "id": "F-skill-5",
+      "dimension": "skills",
+      "statement": "AWS is requested in 3 of 34 postings (9%)",
+      "n_postings": 3,
+      "confidence": "Medium",
+      "confidence_reason": "24 postings (10-29)",
+      "evidence_ids": [
+        "6000775212",
+        "6000646528",
+        "6000583425"
+      ],
+      "data": {
+        "skill": "AWS",
+        "count": 3
+      }
+    },
+    {
+      "id": "F-skill-6",
+      "dimension": "skills",
+      "statement": "Restful Api is requested in 3 of 34 postings (9%)",
+      "n_postings": 3,
+      "confidence": "Medium",
+      "confidence_reason": "24 postings (10-29)",
+      "evidence_ids": [
+        "6000775212",
+        "6000583425",
+        "6000583274"
+      ],
+      "data": {
+        "skill": "Restful Api",
+        "count": 3
+      }
+    },
+    {
+      "id": "F-skill-7",
+      "dimension": "skills",
+      "statement": "Microservices is requested in 3 of 34 postings (9%)",
+      "n_postings": 3,
+      "confidence": "Medium",
+      "confidence_reason": "24 postings (10-29)",
+      "evidence_ids": [
+        "6000775212",
+        "6000583425",
+        "6000583274"
+      ],
+      "data": {
+        "skill": "Microservices",
+        "count": 3
+      }
+    },
+    {
+      "id": "F-skill-8",
+      "dimension": "skills",
+      "statement": "Java is requested in 3 of 34 postings (9%)",
+      "n_postings": 3,
+      "confidence": "Medium",
+      "confidence_reason": "24 postings (10-29)",
+      "evidence_ids": [
+        "6000775212",
+        "6000583425",
+        "5999928661"
+      ],
+      "data": {
+        "skill": "Java",
+        "count": 3
+      }
+    },
+    {
+      "id": "F-skill-coverage",
+      "dimension": "skills",
+      "statement": "24 of 34 postings had identifiable skills (Adzuna returns a truncated description snippet)",
+      "n_postings": 34,
+      "confidence": "High",
+      "confidence_reason": "34 postings (>= 30) with consistent evidence",
+      "evidence_ids": [
+        "6000893378",
+        "6000790331",
+        "6000775212",
+        "6000759432",
+        "6000759286",
+        "6000755865",
+        "6000755058",
+        "6000695834",
+        "6000695368",
+        "6000692375"
+      ],
+      "data": {}
+    }
+  ],
+  "market_stats": {
+    "n_analysed": 34,
+    "reported_total": 4137,
+    "share_last_7_days": 1.0,
+    "share_last_30_days": 1.0,
+    "median_age_days": 0.4,
+    "top_employers": [
+      [
+        "Oracle",
+        6
+      ],
+      [
+        "DataAnnotation",
+        4
+      ],
+      [
+        "Oracle Corporation",
+        3
+      ],
+      [
+        "Dell Technologies",
+        1
+      ],
+      [
+        "Apple",
+        1
+      ],
+      [
+        "Trident Consulting",
+        1
+      ],
+      [
+        "McKesson",
+        1
+      ],
+      [
+        "U.S. Bank",
+        1
+      ],
+      [
+        "Braze",
+        1
+      ],
+      [
+        "Cowen Enterprises Group",
+        1
+      ]
+    ],
+    "top_titles": [
+      [
+        "Senior Software Engineer",
+        4
+      ],
+      [
+        "Full Stack Software Engineer (part-time work from home) - AI Trainer",
+        2
+      ],
+      [
+        "Software Developer 2",
+        2
+      ],
+      [
+        "Software Developer 3",
+        2
+      ],
+      [
+        "Senior Principal Software Engineer – Agentic AI Development-IT",
+        1
+      ],
+      [
+        "Software Engineer, Enterprise Technology Services",
+        1
+      ],
+      [
+        "Mobile Software Engineer (part time work from home) - AI Trainer",
+        1
+      ],
+      [
+        "Software Development Engineer",
+        1
+      ]
+    ],
+    "top_skills": [
+      [
+        "AI",
+        7
+      ],
+      [
+        "Full-stack",
+        4
+      ],
+      [
+        "Machine Learning",
+        4
+      ],
+      [
+        "Software Testing",
+        4
+      ],
+      [
+        "AWS",
+        3
+      ],
+      [
+        "Restful Api",
+        3
+      ],
+      [
+        "Microservices",
+        3
+      ],
+      [
+        "Java",
+        3
+      ],
+      [
+        "Cloud Computing",
+        3
+      ],
+      [
+        "Amazon Ecs",
+        2
+      ],
+      [
+        "Amazon S3",
+        2
+      ],
+      [
+        "Amazon Sns",
+        2
+      ],
+      [
+        "Spring Boot",
+        2
+      ],
+      [
+        "Jakarta Ee",
+        2
+      ],
+      [
+        "Aws Lambda",
+        2
+      ]
+    ],
+    "work_mode_counts": {
+      "unknown": 22,
+      "hybrid": 4,
+      "remote": 7,
+      "onsite": 1
+    },
+    "seniority_counts": {
+      "lead": 4,
+      "unknown": 10,
+      "senior": 13,
+      "mid": 2,
+      "junior": 4,
+      "intern": 1
+    },
+    "salary": {
+      "currency": "USD",
+      "period": "year",
+      "n_disclosed": 9,
+      "n_predicted_excluded": 24,
+      "disclosure_share": 0.265,
+      "median": 115000.0,
+      "p25": 112320.0,
+      "p75": 174800.0,
+      "min": 104062.0,
+      "max": 200000.0,
+      "normalisation_notes": [
+        "24 postings carried only an Adzuna-estimated salary and were excluded",
+        "1 salaries dropped as implausible (likely data-entry errors)"
+      ]
+    },
+    "salary_values": [
+      104062.0,
+      108451.0,
+      112320.0,
+      113360.0,
+      115000.0,
+      154400.0,
+      174800.0,
+      189000.0,
+      200000.0
+    ]
+  }
+}
